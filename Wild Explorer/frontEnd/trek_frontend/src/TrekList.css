@@ -1,0 +1,38 @@
+.trek-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-left: 100px;
+  margin-right: 100px;
+  background-color: transparent;
+  
+}
+
+.card1 {
+  width: 200px;
+  height: 260px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  background-color: transparent;
+  backdrop-filter: blur(5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.name{
+  margin-top: 10px;
+}
+
+.price{
+  width: 100px; 
+  border-radius: 15px; 
+  background-color:rgb(240, 213, 61);
+  color: black;
+}
+
